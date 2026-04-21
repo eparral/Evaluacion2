@@ -40,4 +40,8 @@ registroForm.addEventListener("submit", function (event) {
 
   mostrarMensaje("Mascota registrada correctamente. La ficha fue guardada en el club.", "success");
   registroForm.reset();
+
+  setTimeout(function () {
+    window.location.href = "acceso.html";
+  }, 1000);
 });

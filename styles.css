@@ -17,11 +17,15 @@ main {
 
 h1 {
   text-align: center;
-  color: #2f6b2f;
+  color: #000000;
 }
 
 h2 {
   text-align: center;
+}
+
+h3 {
+  margin-bottom: 5px;
 }
 
 label {
@@ -35,7 +39,7 @@ textarea {
   width: 100%;
   padding: 8px;
   margin-top: 5px;
-  border: 1px solid #999999;
+  border: 1px solid #000000;
   border-radius: 4px;
   box-sizing: border-box;
 }
@@ -57,15 +61,15 @@ a {
 }
 
 button {
-  background-color: #4caf50;
-  color: white;
-  border: none;
+  background-color: #eeeeee;
+  color: rgb(0, 0, 0);
+  border: 2px solid #999999;
   cursor: pointer;
 }
 
 a {
   background-color: #eeeeee;
-  color: #222222;
+  color: #000000;
   border: 1px solid #999999;
 }
 
@@ -85,10 +89,35 @@ a {
 .success {
   display: block;
   background-color: #d9ffd6;
-  color: #1d6b1d;
+  color: #1316e6;
 }
 
 .hint {
   font-size: 14px;
   text-align: center;
+}
+
+.patitas {
+  text-align: center;
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.menu {
+  margin-top: 10px;
+}
+
+.info {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f4f4f4;
+  border: 1px solid #cccccc;
+}
+
+.fondo-veterinaria {
+  background-color: #dff5f2;
+  background-image:
+    linear-gradient(90deg, rgba(52, 160, 164, 0.18) 2px, transparent 2px),
+    linear-gradient(rgba(52, 160, 164, 0.18) 2px, transparent 2px);
+  background-size: 45px 45px;
 }

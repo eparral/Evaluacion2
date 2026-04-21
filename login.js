@@ -18,7 +18,7 @@ loginForm.addEventListener("submit", function (event) {
   }
 
   if (usuario === usuarioValido && contrasena === contrasenaValida) {
-    window.location.href = "acceso.html";
+    window.location.href = "formulario.html";
   } else {
     mensajeLogin.textContent = "Usuario o contrasena incorrectos. Verifica tus datos de acceso.";
     mensajeLogin.classList.add("error");
