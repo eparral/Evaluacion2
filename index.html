@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | App Mascotas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>App Mascotas</h1>
+    <h2>Login</h2>
+    <p>Ingresa con tu usuario y contrasena.</p>
+
+    <form id="loginForm" novalidate>
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Ej: user15" autocomplete="username">
+
+      <label for="contrasena">Contrasena</label>
+      <input type="password" id="contrasena" name="contrasena" placeholder="Clave de acceso" autocomplete="current-password">
+
+      <button type="submit">Iniciar sesion</button>
+      <a class="secondary-link" href="formulario.html">Registrar nueva mascota</a>
+    </form>
+
+    <div id="mensajeLogin" class="message" aria-live="polite"></div>
+    <p class="hint">Usuario: <strong>user15</strong> | Clave: <strong>5678</strong></p>
+  </main>
+</body>
+</html>
